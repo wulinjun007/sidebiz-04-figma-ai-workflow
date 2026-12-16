@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="三分支总图">
+  <rect width="960" height="420" fill="#1a1f26"/>
+  <text x="24" y="36" fill="#d4a017" font-family="ui-monospace,monospace" font-size="14">BRANCHES · Figma+AI 提效样题</text>
+  <!-- normal -->
+  <rect x="24" y="56" width="900" height="100" rx="8" fill="#232a33" stroke="#3b82c4"/>
+  <text x="40" y="84" fill="#3b82c4" font-size="14" font-family="IBM Plex Sans,sans-serif" font-weight="700">正常执行 Normal</text>
+  <text x="40" y="112" fill="#e8eef4" font-size="12" font-family="IBM Plex Sans,sans-serif">Figma URL → MCP get_figma_data → Token Lint → Naming Agent → State Matrix → Code Connect 检查 → 差异报告</text>
+  <text x="40" y="136" fill="#9aa8b6" font-size="11" font-family="ui-monospace,monospace">人工校验点：驾驶限制态 / 无障碍对比度 / 对外可发布范围</text>
+  <!-- timeout -->
+  <rect x="24" y="172" width="900" height="100" rx="8" fill="#232a33" stroke="#d4a017"/>
+  <text x="40" y="200" fill="#d4a017" font-size="14" font-family="IBM Plex Sans,sans-serif" font-weight="700">模型超时 Model Timeout</text>
+  <text x="40" y="228" fill="#e8eef4" font-size="12" font-family="IBM Plex Sans,sans-serif">保留已拉取节点缓存 → 切换本地小模型续跑 Lint → 远程模型仅做命名建议 → 合并报告标「部分自动」</text>
+  <text x="40" y="252" fill="#9aa8b6" font-size="11" font-family="ui-monospace,monospace">恢复：指数退避；禁止空报告当成功</text>
+  <!-- human -->
+  <rect x="24" y="288" width="900" height="100" rx="8" fill="#232a33" stroke="#3d4f66"/>
+  <text x="40" y="316" fill="#e8eef4" font-size="14" font-family="IBM Plex Sans,sans-serif" font-weight="700">人工退回 Human Reject</text>
+  <text x="40" y="344" fill="#e8eef4" font-size="12" font-family="IBM Plex Sans,sans-serif">评审驳回命名或状态覆盖不足 → 写回 issue 标签 → Agent 只改被退回段 → 重新跑 Eval 子集</text>
+  <text x="40" y="368" fill="#9aa8b6" font-size="11" font-family="ui-monospace,monospace">审计：谁退回、哪条红线、第几版通过</text>
+</svg>

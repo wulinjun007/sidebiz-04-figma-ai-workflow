@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="grab/cursor-talk-to-figma-mcp">
+  <rect width="640" height="220" fill="#1a1f26"/>
+  <rect x="12" y="12" width="616" height="196" rx="8" fill="#232a33" stroke="#3d4f66"/>
+  <text x="28" y="42" fill="#d4a017" font-family="ui-monospace,monospace" font-size="13">#02 · ★7168 · ddd90f3</text>
+  <text x="28" y="68" fill="#e8eef4" font-family="IBM Plex Sans,Segoe UI,sans-serif" font-size="18" font-weight="600">grab/cursor-talk-to-figma-mcp</text>
+  <text x="28" y="94" fill="#9aa8b6" font-family="IBM Plex Sans,Segoe UI,sans-serif" font-size="12">TalkToFigma 双向 MCP：Agent 可读画布也可写节点（含 set_image_f…</text>
+  <rect x="28" y="112" width="111" height="10" fill="#3b82c4"/>
+  <rect x="160" y="112" width="116" height="10" fill="#3b82c4" opacity=".85"/>
+  <rect x="292" y="112" width="96" height="10" fill="#3b82c4" opacity=".7"/>
+  <rect x="424" y="112" width="120" height="10" fill="#d4a017"/>
+  <text x="28" y="140" fill="#9aa8b6" font-size="11" font-family="ui-monospace,monospace">适配37 协同29 追踪16 维护10 → 92</text>
+  <text x="28" y="168" fill="#e8eef4" font-size="12" font-family="IBM Plex Sans,Segoe UI,sans-serif">状态：实测受限</text>
+  <text x="28" y="190" fill="#9aa8b6" font-size="11" font-family="IBM Plex Sans,Segoe UI,sans-serif">本地插件+MCP；Figma 桌面；写操作需人工确认点；远程大模型</text>
+</svg>

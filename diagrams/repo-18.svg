@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="arinspunk/claude-talk-to-figma-mcp">
+  <rect width="640" height="220" fill="#1a1f26"/>
+  <rect x="12" y="12" width="616" height="196" rx="8" fill="#232a33" stroke="#3d4f66"/>
+  <text x="28" y="42" fill="#d4a017" font-family="ui-monospace,monospace" font-size="13">#18 · ★694 · c7adf24</text>
+  <text x="28" y="68" fill="#e8eef4" font-family="IBM Plex Sans,Segoe UI,sans-serif" font-size="18" font-weight="600">arinspunk/claude-talk-to-figma-mcp</text>
+  <text x="28" y="94" fill="#9aa8b6" font-family="IBM Plex Sans,Segoe UI,sans-serif" font-size="12">Claude Desktop 向 Figma 读写的 MCP 实现</text>
+  <rect x="28" y="112" width="90" height="10" fill="#3b82c4"/>
+  <rect x="160" y="112" width="104" height="10" fill="#3b82c4" opacity=".85"/>
+  <rect x="292" y="112" width="60" height="10" fill="#3b82c4" opacity=".7"/>
+  <rect x="424" y="112" width="84" height="10" fill="#d4a017"/>
+  <text x="28" y="140" fill="#9aa8b6" font-size="11" font-family="ui-monospace,monospace">适配30 协同26 追踪10 维护7 → 73</text>
+  <text x="28" y="168" fill="#e8eef4" font-size="12" font-family="IBM Plex Sans,Segoe UI,sans-serif">状态：源码或文档可见</text>
+  <text x="28" y="190" fill="#9aa8b6" font-size="11" font-family="IBM Plex Sans,Segoe UI,sans-serif">Claude Desktop MCP；Figma；本地；人工合并结论</text>
+</svg>
