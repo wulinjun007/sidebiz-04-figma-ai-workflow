@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>方向 04｜Figma + AI 垂直设计提效工作流与持续更新手册</title>
+<meta name="description" content="Figma+AI 设计提效手册：Token 校验、命名治理、状态矩阵、可运行交付与差异报告。石墨蓝图风，去 AI 味。"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="assets-data-hero.js" defer><\/script>
+<script src="assets-data-workflow.js" defer><\/script>
+<script src="assets-data-token.js" defer><\/script>
+</head>
+<body>
+<nav class="topnav"><div class="inner">
+  <a class="brand" href="#top">DIR-04</a>
+  <a href="#rewrite">需求重写</a>
+  <a href="#salary">年薪分层</a>
+  <a href="#github">GitHub×18</a>
+  <a href="#configurator">工作流配置器</a>
+  <a href="#seven">7问</a>
+  <a href="#hundred">100×</a>
+  <a href="#risks">风险</a>
+  <a href="#models">思维模型</a>
+  <a href="#iters">5轮迭代</a>
+  <a href="#verify">验证</a>
+  <a href="report.md">report.md</a>
+</div></nav>
+
+<div class="wrap" id="top">
+<header class="hero">
+  <div>
+    <div class="kicker">SIDEBIZ 04 · EVIDENCE: 直接证据中 · 2026-12-16 America/Los_Angeles</div>
+    <h1>「Figma + AI」垂直设计提效工作流与持续更新手册</h1>
+    <p class="lead">面向 UI / 交互 / 产品设计师：把 AI 接进需求梳理、信息架构、状态拆解、原型与动效探索——不是又一份通用 ChatGPT 提示词合集，而是带 Eval、差异报告与版本更新机制的工程手册。</p>
+    <p class="note">已知证据口径：闲鱼「小卤蛋也」AI 手册文档店全店卖出 17,674 / 好评 97%（全店累计≠单品）；小红书知识库类中位约 69 元。垂直「Figma+AI 设计工作流」单独成交样本未知——本站不编造销量。</p>
+  </div>
+  <figure class="hero-card">
+    <img data-asset="hero" src="assets/hero-blueprint-web.jpg" alt="石墨桌面与钴蓝蓝图：Figma 组件与 Token 标注" width="1280" height="720"/>
+    <figcaption>场景图 1 · 精密蓝图桌（石墨 / 钴蓝网格 / 琥珀标注）</figcaption>
+  </figure>
+</header>
+
+<section id="rewrite">
+  <h2>第一件事 · 深度重写需求</h2>
+  <p class="sub">先回答顶尖专家标准四点，再重写方向 04 需求。</p>
+  <div class="grid-2">
+    <div class="card"><h3>① 顶尖专家会多做的事</h3>
+      <p>不只卖提示词：会定义「设计系统健康度」目标函数与可复现 Eval；把 Variables/Token 真源与仓库 JSON 的漂移做成自动 diff；强制每个章节附脱敏前后对比与失败案例；设计周更/工具变更的废弃策略；把答疑边界写成合同式说明（不代做商业稿、不承诺面试过关）。</p></div>
+    <div class="card"><h3>② 一手素材（非二手整理稿）</h3>
+      <p>真实 Figma 文件版本历史与 Variables 导出、组件命名冲突原件、硬编码色 lint 原始报告、设计↔开发扯皮的标注截图、工具 changelog、买家退款理由原文；而不是已经美化过的「AI 神器清单」截图。</p></div>
+    <div class="card"><h3>③ 方法与专业工具</h3>
+      <p>方法：Token 真源治理、状态矩阵覆盖率、对抗式评审、单模型基线 vs 多 Agent+规则引擎对照、版本冻结。工具：Figma Variables / Tokens Studio、Figma MCP（Framelink / TalkToFigma / Console MCP）、Design Lint、Code Connect、Style Dictionary、Promptfoo/自建 rubric。</p></div>
+    <div class="card"><h3>④ 客观依据（除你我之外）</h3>
+      <p>同一脱敏样题两次跑出的差异报告哈希；故意植入硬编码色的检出率；状态矩阵对规范四态的覆盖清单；公开 GitHub commit 与 Stars（检索日标注）；邻近品类成交仅作价格带参考并标明口径。</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>重写后的完整需求（满足以上四点）</h3>
+    <p>交付一份可周更的「Figma + AI 设计提效手册 MVP」：至少 2 个完整章节（建议：Design Token/变量校验；组件状态矩阵），每章含可复制步骤、脱敏 Figma 示例、提示词、前后对比、失败案例与 Eval 条目；配套自动/半自动差异报告链路说明；定价分基础文档 / 含示例文件 / 含更新与有限答疑三档；7 天验证只看咨询与收藏，不把邻近品类销量外推为已验证收入。成功线与止损线必须可观测；禁止无凭证的「实测通过」声明。</p>
+  </div>
+</section>
+
+<section id="salary">
+  <h2>第二件事 · 年薪分层：如何立刻用 AI 产生价值</h2>
+  <p class="sub">核心区分：不是谁 prompt 写得好，而是谁定义评价标准、谁掌握验证回路、谁控制目标函数。</p>
+  <div class="grid-2">
+    <div class="card"><h3>30–80w · 效率放大器</h3>
+      <p>用 AI 填提示词草稿、整理状态表、写 lint 规则说明；你定框架与验收。工作流：Figma 导出 → AI 初稿 → Design Lint → 你全量审。护城河：垂直案例库（HMI/游戏 UI）而不是通用提示词。</p></div>
+    <div class="card"><h3>100–300w · 自动化实验台</h3>
+      <p>自建小型 Agent：拉节点、跑 Token diff、扫命名、出对比图；写 Eval 集；多模型互审。你聚焦：选章节优先级、解读失败、决定哪本手册值得周更。</p></div>
+    <div class="card"><h3>500w–千万 · 假设生成器 + 红队</h3>
+      <p>定义「设计系统健康」新标尺；搭自改进闭环；让 AI 攻击你的目录与定价假设；谈判更新节奏与算力/工具预算。人守问题定义与资源投向。</p></div>
+    <div class="card"><h3>上亿 · 路线沙盘</h3>
+      <p>AI 推演「做插件 / 做手册 / 做企业培训」多路线的概率与机会成本；压力测试监管与平台风险。人下注，承担不对称结果。</p></div>
+  </div>
+  <p class="callout" style="margin-top:14px">对你可迁移：先给手册章节写裁判（检出率、覆盖率、哈希稳定），再让 AI 批量生成；每次上架前强制对抗：AI 扮演差评买家攻击过时风险。</p>
+</section>
+
+<section id="github">
+  <h2>第三件事 · GitHub 自动化工作台研究（18）</h2>
+  <p class="sub">检索日 2026-12-16 America/Los_Angeles。统一样题：Figma 节点/组件库 + 交互规范 → Token 校验、命名治理、状态矩阵、可运行前端/标注、差异报告。评分：适配40 / 协同30 / 追踪20 / 维护10。不足 20 个按合格数纳入（宁缺毋滥）。</p>
+  <div class="card">
+    <p><span class="tag">统一样题输入</span>脱敏 Figma 链接 + 四态规范（见 <a href="samples/desensitized-brief.md">samples/desensitized-brief.md</a>）</p>
+    <p><span class="tag">通过标准</span>硬编码色 3/3 检出；四态全覆盖；两次报告稳定；无 Token 时失败在凭证步</p>
+    <p><span class="tag">Top3 试跑</span>本机缺 FIGMA_API_KEY / 桌面插件桥 → 标「实测受限」，下方附完整复现命令。最值得移植：<strong>节点缓存 + 规则引擎 Lint 与 LLM 命名分工</strong>（超时仍可出部分报告）。</p>
+  </div>
+  <figure class="hero-card" style="margin:14px 0">
+    <img data-asset="workflow" src="assets/workflow-console-web.jpg" alt="双屏：Figma Variables 与 Token lint 终端" width="1280" height="720"/>
+    <figcaption>场景图 2 · 工作流控制台（Variables ↔ diff）</figcaption>
+  </figure>
+  <h3 style="margin-top:1.2rem">三分支总图（可切换说明）</h3>
+  <div class="branch-tabs">
+    <button type="button" class="active" data-branch="normal">正常执行</button>
+    <button type="button" data-branch="timeout">模型超时</button>
+    <button type="button" data-branch="reject">人工退回</button>
+  </div>
+  <p id="branch-note" class="repo-meta">正常执行：完整 MCP→Lint→Matrix→Code Connect→报告。人工只守驾驶限制态与无障碍。</p>
+  <div class="diagram"><object data="diagrams/branch-flows.svg" type="image/svg+xml">branch flows</object></div>
+  <div class="repo-grid" style="margin-top:18px"><article class="repo-item card" id="repo-01">
+  <div class="diagram"><object data="diagrams/repo-01.svg" type="image/svg+xml" title="GLips/Figma-Context-MCP">repo 1</object></div>
+  <div class="repo-meta">
+    <span class="score">#01 · 94分</span>
+    · <a href="https://github.com/GLips/Figma-Context-MCP" rel="noopener" target="_blank">GLips/Figma-Context-MCP</a>
+    · commit <code>c083d65</code> (2026-06-24) · ★16451
+    · <span class="badge warn">实测受限</span>
+  </div>
+  <p><strong>机制：</strong>Framelink MCP：把 Figma 节点布局/样式结构化喂给 Cursor 等编码 Agent</p>
+  <p><strong>可借用：</strong>手册样题的「读稿」入口：统一节点 JSON，再挂 Token 校验与状态矩阵 Agent</p>
+  <p><strong>位置：</strong>本地 MCP 客户端；远程 Figma REST；上下文在 IDE；模型由 Cursor/Claude 调度</p>
+  <pre>npx figma-developer-mcp --figma-api-key=$FIGMA_TOKEN  # 通过：对同一节点两次 get_figma_data 字段稳定，且能导出组件树</pre>
+</article>
+<article class="repo-item card" id="repo-02">
+  <div class="diagram"><object data="diagrams/repo-02.svg" type="image/svg+xml" title="grab/cursor-talk-to-figma-mcp">repo 2</object></div>
+  <div class="repo-meta">
+    <span class="score">#02 · 92分</span>
+    · <a href="https://github.com/grab/cursor-talk-to-figma-mcp" rel="noopener" target="_blank">grab/cursor-talk-to-figma-mcp</a>
+    · commit <code>ddd90f3</code> (2026-07-26) · ★7168
+    · <span class="badge warn">实测受限</span>
+  </div>
+  <p><strong>机制：</strong>TalkToFigma 双向 MCP：Agent 可读画布也可写节点（含 set_image_fill / rename_node）</p>
+  <p><strong>可借用：</strong>组件命名治理与状态变体批量改名；超时后用插件通道重试</p>
+  <p><strong>位置：</strong>本地插件+MCP；Figma 桌面；写操作需人工确认点；远程大模型</p>
+  <pre>git clone https://github.com/grab/cursor-talk-to-figma-mcp && bun install && bun socket  # 通过：rename_node 可回滚且审计日志可查</pre>
+</article>
+<article class="repo-item card" id="repo-03">
+  <div class="diagram"><object data="diagrams/repo-03.svg" type="image/svg+xml" title="southleft/figma-console-mcp">repo 3</object></div>
+  <div class="repo-meta">
+    <span class="score">#03 · 91分</span>
+    · <a href="https://github.com/southleft/figma-console-mcp" rel="noopener" target="_blank">southleft/figma-console-mcp</a>
+    · commit <code>5a5d1d3</code> (2026-12-10) · ★3614
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Design System as API：提取/创建/调试变量与组件，面向设计系统巡检</p>
+  <p><strong>可借用：</strong>变量漂移巡检与 WCAG/命名规则批跑，输出差异报告</p>
+  <p><strong>位置：</strong>本地 MCP；Figma 文件权限；结果落本地 JSON；多模型可挂评判</p>
+  <pre>git clone https://github.com/southleft/figma-console-mcp && npm i && npm start  # 通过：对示例库跑出 variables diff 非空且可复现</pre>
+</article>
+<article class="repo-item card" id="repo-04">
+  <div class="diagram"><object data="diagrams/repo-04.svg" type="image/svg+xml" title="tokens-studio/figma-plugin">repo 4</object></div>
+  <div class="repo-meta">
+    <span class="score">#04 · 89分</span>
+    · <a href="https://github.com/tokens-studio/figma-plugin" rel="noopener" target="_blank">tokens-studio/figma-plugin</a>
+    · commit <code>91e9d6c</code> (2026-12-14) · ★1639
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Tokens Studio：Design Token 权威源，多主题/多维度变量同步</p>
+  <p><strong>可借用：</strong>手册「Token 真源」章节：以插件为源，AI 只做校验与 PR 描述</p>
+  <p><strong>位置：</strong>Figma 插件；token JSON 可进 Git；CI 可接 style-dictionary</p>
+  <pre>开 Tokens Studio → Export JSON → style-dictionary build  # 通过：两次导出 hash 一致且 CSS 变量可编译</pre>
+</article>
+<article class="repo-item card" id="repo-05">
+  <div class="diagram"><object data="diagrams/repo-05.svg" type="image/svg+xml" title="figma/code-connect">repo 5</object></div>
+  <div class="repo-meta">
+    <span class="score">#05 · 88分</span>
+    · <a href="https://github.com/figma/code-connect" rel="noopener" target="_blank">figma/code-connect</a>
+    · commit <code>d1c3408</code> (2026-12-09) · ★1625
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Code Connect：设计组件 ↔ 代码组件映射，Dev Mode 可跳转</p>
+  <p><strong>可借用：</strong>交付验收标准：状态矩阵生成后必须挂上 Code Connect 映射表</p>
+  <p><strong>位置：</strong>CLI/仓库；远程 Figma；映射文件进 Git；CI 可检查缺失映射</p>
+  <pre>npx @figma/code-connect connect  # 通过：示例 Button 主状态全部有 code 映射且 parse 无错</pre>
+</article>
+<article class="repo-item card" id="repo-06">
+  <div class="diagram"><object data="diagrams/repo-06.svg" type="image/svg+xml" title="onlook-dev/onlook">repo 6</object></div>
+  <div class="repo-meta">
+    <span class="score">#06 · 87分</span>
+    · <a href="https://github.com/onlook-dev/onlook" rel="noopener" target="_blank">onlook-dev/onlook</a>
+    · commit <code>ed8ab9a</code> (2026-12-16) · ★28356
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>开源 AI-First 可视化设计/前端编辑器，设计即代码</p>
+  <p><strong>可借用：</strong>手册「探索态」：用可视化编辑快速试交互，再回灌 Figma 规范</p>
+  <p><strong>位置：</strong>本地/桌面客户端；可接远程模型；项目文件本地；人审发布</p>
+  <pre>git clone https://github.com/onlook-dev/onlook && bun i && bun dev  # 通过：打开示例项目可热改样式且导出代码可构建</pre>
+</article>
+<article class="repo-item card" id="repo-07">
+  <div class="diagram"><object data="diagrams/repo-07.svg" type="image/svg+xml" title="awdr74100/figwright">repo 7</object></div>
+  <div class="repo-meta">
+    <span class="score">#07 · 86分</span>
+    · <a href="https://github.com/awdr74100/figwright" rel="noopener" target="_blank">awdr74100/figwright</a>
+    · commit <code>2014518</code> (2026-12-12) · ★1750
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>双向 Figma MCP：设计→框架感知代码，也可 code→Figma</p>
+  <p><strong>可借用：</strong>异常恢复：代码侧修复后推回画布，减少单向漂移</p>
+  <p><strong>位置：</strong>本地 MCP；远程模型；双向同步需冲突策略；文件在 Figma+Git</p>
+  <pre>查阅 README 安装 MCP → 对同一 Frame 做 design→code→push-back  # 通过：往返后关键 Token 名不变</pre>
+</article>
+<article class="repo-item card" id="repo-08">
+  <div class="diagram"><object data="diagrams/repo-08.svg" type="image/svg+xml" title="gethopp/figma-mcp-bridge">repo 8</object></div>
+  <div class="repo-meta">
+    <span class="score">#08 · 84分</span>
+    · <a href="https://github.com/gethopp/figma-mcp-bridge" rel="noopener" target="_blank">gethopp/figma-mcp-bridge</a>
+    · commit <code>17c62e4</code> (2026-11-25) · ★1039
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Plugin+MCP 旁路 API 限额，提升批量读取稳定性</p>
+  <p><strong>可借用：</strong>大批量组件巡检时的限流降级与重试队列</p>
+  <p><strong>位置：</strong>本地插件桥；Figma；缓存本地；模型侧只消费缓存</p>
+  <pre>npm i -g 按 README 启动 bridge  # 通过：连续 50 次节点读取无 429 或可自动退避</pre>
+</article>
+<article class="repo-item card" id="repo-09">
+  <div class="diagram"><object data="diagrams/repo-09.svg" type="image/svg+xml" title="lukasoppermann/design-tokens">repo 9</object></div>
+  <div class="repo-meta">
+    <span class="score">#09 · 83分</span>
+    · <a href="https://github.com/lukasoppermann/design-tokens" rel="noopener" target="_blank">lukasoppermann/design-tokens</a>
+    · commit <code>0acc078</code> (2026-02-16) · ★1132
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Figma 插件导出 Amazon Style Dictionary 兼容 Token JSON</p>
+  <p><strong>可借用：</strong>无 Tokens Studio 时的轻量导出基线，便于 AI 做 diff</p>
+  <p><strong>位置：</strong>Figma 插件；JSON→CI；本地构建；人工审 theme</p>
+  <pre>插件 Export → npx style-dictionary build  # 通过：输出 CSS/JSON 与黄金样本 diff 为空</pre>
+</article>
+<article class="repo-item card" id="repo-10">
+  <div class="diagram"><object data="diagrams/repo-10.svg" type="image/svg+xml" title="Manavarya09/design-extract">repo 10</object></div>
+  <div class="repo-meta">
+    <span class="score">#10 · 82分</span>
+    · <a href="https://github.com/Manavarya09/design-extract" rel="noopener" target="_blank">Manavarya09/design-extract</a>
+    · commit <code>a6e4414</code> (2026-12-09) · ★5338
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>一键抽取站点设计系统：DTCG tokens / 语义层</p>
+  <p><strong>可借用：</strong>竞品或旧站→Token 初稿，再人工对齐 Figma Variables</p>
+  <p><strong>位置：</strong>CLI；目标 URL；输出本地；可再喂给 LLM 清洗命名</p>
+  <pre>npx design-extract <url>  # 通过：生成 DTCG JSON 且颜色/字号层可被 Tokens Studio 导入</pre>
+</article>
+<article class="repo-item card" id="repo-11">
+  <div class="diagram"><object data="diagrams/repo-11.svg" type="image/svg+xml" title="plugin87/ux-ui-agent-skills">repo 11</object></div>
+  <div class="repo-meta">
+    <span class="score">#11 · 81分</span>
+    · <a href="https://github.com/plugin87/ux-ui-agent-skills" rel="noopener" target="_blank">plugin87/ux-ui-agent-skills</a>
+    · commit <code>d0ee2fa</code> (2026-11-18) · ★3318
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>面向 Claude Code/Cursor 的设计系统 Agent Skills（DTCG/组件规范）</p>
+  <p><strong>可借用：</strong>把手册步骤写成可加载 skill，减少提示词漂移</p>
+  <p><strong>位置：</strong>本地 skill 文件；IDE Agent；无强制云端；版本进 Git</p>
+  <pre>按 README 安装 skills 后让 Agent 审计示例库  # 通过：输出含命名违规列表且可复跑</pre>
+</article>
+<article class="repo-item card" id="repo-12">
+  <div class="diagram"><object data="diagrams/repo-12.svg" type="image/svg+xml" title="BuilderIO/figma-html">repo 12</object></div>
+  <div class="repo-meta">
+    <span class="score">#12 · 80分</span>
+    · <a href="https://github.com/BuilderIO/figma-html" rel="noopener" target="_blank">BuilderIO/figma-html</a>
+    · commit <code>2b24434</code> (2025-08-19) · ★3730
+    · <span class="badge warn">官方演示可见</span>
+  </div>
+  <p><strong>机制：</strong>任意网页→可编辑 Figma（html-to-design）</p>
+  <p><strong>可借用：</strong>从线上真实页回流画布，做「现状 vs 规范」对照素材</p>
+  <p><strong>位置：</strong>插件/服务；远程转换；结果进 Figma；人工整理图层</p>
+  <pre>按仓库说明用插件导入公开页  # 通过：导入后主要色板可被识别为 Variables 候选</pre>
+</article>
+<article class="repo-item card" id="repo-13">
+  <div class="diagram"><object data="diagrams/repo-13.svg" type="image/svg+xml" title="bernaferrari/FigmaToCode">repo 13</object></div>
+  <div class="repo-meta">
+    <span class="score">#13 · 79分</span>
+    · <a href="https://github.com/bernaferrari/FigmaToCode" rel="noopener" target="_blank">bernaferrari/FigmaToCode</a>
+    · commit <code>b6284eb</code> (2026-12-12) · ★5314
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Figma→HTML/Tailwind/Flutter/SwiftUI 响应式导出</p>
+  <p><strong>可借用：</strong>状态矩阵「可运行前端」基线，不依赖大模型幻觉布局</p>
+  <p><strong>位置：</strong>Figma 插件；本地导出；无模型也可跑；人审样式</p>
+  <pre>安装插件 → Export Tailwind  # 通过：导出可在 Vite 空项目 npm run build 通过</pre>
+</article>
+<article class="repo-item card" id="repo-14">
+  <div class="diagram"><object data="diagrams/repo-14.svg" type="image/svg+xml" title="figma/mcp-server-guide">repo 14</object></div>
+  <div class="repo-meta">
+    <span class="score">#14 · 78分</span>
+    · <a href="https://github.com/figma/mcp-server-guide" rel="noopener" target="_blank">figma/mcp-server-guide</a>
+    · commit <code>e148867</code> (2026-12-15) · ★2637
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>官方 Figma MCP 使用指南与 skills 版本说明</p>
+  <p><strong>可借用：</strong>手册更新机制对齐官方 skills 版本号，避免过时教法</p>
+  <p><strong>位置：</strong>文档；官方 MCP；版本随仓库更新；人工跟进 changelog</p>
+  <pre>阅读 README 并核对 Dev Mode MCP 权限  # 通过：官方示例 prompt 在有权限文件上返回结构</pre>
+</article>
+<article class="repo-item card" id="repo-15">
+  <div class="diagram"><object data="diagrams/repo-15.svg" type="image/svg+xml" title="destefanis/design-lint">repo 15</object></div>
+  <div class="repo-meta">
+    <span class="score">#15 · 76分</span>
+    · <a href="https://github.com/destefanis/design-lint" rel="noopener" target="_blank">destefanis/design-lint</a>
+    · commit <code>4c3c40c</code> (2023-11-16) · ★522
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Figma Design Lint：样式/Token 使用违规扫描</p>
+  <p><strong>可借用：</strong>人工校验点前的静态红灯：未用 Variables 的硬编码色</p>
+  <p><strong>位置：</strong>Figma 插件；结果在插件面板；可截图进报告</p>
+  <pre>运行 Design Lint 于示例文件  # 通过：故意硬编码色可被检出</pre>
+</article>
+<article class="repo-item card" id="repo-16">
+  <div class="diagram"><object data="diagrams/repo-16.svg" type="image/svg+xml" title="mikaelvesavuori/figmagic">repo 16</object></div>
+  <div class="repo-meta">
+    <span class="score">#16 · 75分</span>
+    · <a href="https://github.com/mikaelvesavuori/figmagic" rel="noopener" target="_blank">mikaelvesavuori/figmagic</a>
+    · commit <code>164e433</code> (2025-01-09) · ★861
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Figmagic：从 Figma 生成 Token/图形元素，对接 DevOps</p>
+  <p><strong>可借用：</strong>CI 里定期拉取 Token，做手册「周更」自动化骨架</p>
+  <p><strong>位置：</strong>CLI；Figma Token；输出进仓库；CI cron</p>
+  <pre>npx figmagic  # 通过：.figmagicrc 指向演示文件且生成 tokens 目录</pre>
+</article>
+<article class="repo-item card" id="repo-17">
+  <div class="diagram"><object data="diagrams/repo-17.svg" type="image/svg+xml" title="figma/sds">repo 17</object></div>
+  <div class="repo-meta">
+    <span class="score">#17 · 74分</span>
+    · <a href="https://github.com/figma/sds" rel="noopener" target="_blank">figma/sds</a>
+    · commit <code>05525f7</code> (2026-10-02) · ★882
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Simple Design System：Variables/Styles/Components 教学基线库</p>
+  <p><strong>可借用：</strong>手册示例文件可直接 fork SDS，避免从零编造组件</p>
+  <p><strong>位置：</strong>Figma 社区文件+代码；只读学习；本地克隆</p>
+  <pre>clone 仓库并打开配套 Figma 社区文件  # 通过：Variables 集合与代码 token 命名可对照</pre>
+</article>
+<article class="repo-item card" id="repo-18">
+  <div class="diagram"><object data="diagrams/repo-18.svg" type="image/svg+xml" title="arinspunk/claude-talk-to-figma-mcp">repo 18</object></div>
+  <div class="repo-meta">
+    <span class="score">#18 · 73分</span>
+    · <a href="https://github.com/arinspunk/claude-talk-to-figma-mcp" rel="noopener" target="_blank">arinspunk/claude-talk-to-figma-mcp</a>
+    · commit <code>c7adf24</code> (2026-04-18) · ★694
+    · <span class="badge warn">源码或文档可见</span>
+  </div>
+  <p><strong>机制：</strong>Claude Desktop 向 Figma 读写的 MCP 实现</p>
+  <p><strong>可借用：</strong>多模型对抗：同一巡检任务用 Claude 与 GPT 交叉找漏</p>
+  <p><strong>位置：</strong>Claude Desktop MCP；Figma；本地；人工合并结论</p>
+  <pre>配置 claude_desktop_config.json 后重启  # 通过：列出当前页 Frame 名称与插件一致</pre>
+</article></div>
+</section>
+
+<section id="configurator">
+  <h2>第五件事配套 · Figma + AI 提效工作流配置器</h2>
+  <p class="sub">按痛点切换链路；实时显示步骤、人工校验点与版本漂移风险。</p>
+  <div class="pains">
+    <button type="button" class="pain active" data-pain="vars">变量同步</button>
+    <button type="button" class="pain" data-pain="states">状态表生成</button>
+    <button type="button" class="pain" data-pain="codegen">设计转代码</button>
+    <button type="button" class="pain" data-pain="audit">组件巡检</button>
+  </div>
+  <div class="pipeline"></div>
+  <p class="risk risk-line" style="margin-top:10px"></p>
+  <figure class="hero-card" style="margin-top:16px">
+    <img data-asset="token" src="assets/token-diff-board-web.jpg" alt="Token 差异对照板" width="1280" height="720"/>
+    <figcaption>场景图 3 · Token diff 看板</figcaption>
+  </figure>
+</section>
+
+<section id="seven">
+  <h2>第四件事 · 第一性原理 7 问</h2>
+  <div class="grid-2">
+    <div class="card"><h3>1. 惯例 vs 真理</h3><p>照搬：长提示词合集、一次买断永不过时。习惯非真理：工具月更，手册若不绑 Eval 与废弃策略，默认会腐坏。</p></div>
+    <div class="card"><h3>2. 单元与溢价</h3><p>单元：一个可复现章节（步骤+示例+对比+Eval）。成本：时间与示例脱敏。溢价：周更承诺、垂直场景（HMI）、有限答疑——不是字体好看。</p></div>
+    <div class="card"><h3>3. 谁的需求</h3><p>原始问题仍在：设计师不知如何把 AI 接进状态拆解与规范同步。可删：赚钱话术、无文件的空提示词。先做 2 章再谈平台。</p></div>
+    <div class="card"><h3>4. 极大规模</h3><p>若万人买，过时差评会放大。从零会做：章节模块化 + 自动回归样题 + 变更日志，而不是一本 PDF 到底。</p></div>
+    <div class="card"><h3>5. 护城河</h3><p>静态 PDF 易抄；护城河是迭代节奏、样题库、垂直案例与售后边界执行力。对手抄文案抄不走你的周更 diff。</p></div>
+    <div class="card"><h3>6. 目标与坏消息</h3><p>目标：创造可验证的提效方法，赚钱是结果。最坏：垂直无人买单。愿面对：邻近销量≠本方向。沉没成本：不要因已写万字就加价。</p></div>
+    <div class="card"><h3>7. 砍冗余与危机</h3><p>先砍通用办公提示词与空谈趋势。驱动力：用作品集/HMI 主线反哺示例。危机：工具大改版→立刻标废弃章节并停售旧包。</p></div>
+    <div class="card"><h3>结论与行动</h3><p>7 天只验证 2 章样稿+上架草稿的咨询/收藏；成功线自定可观测指标；止损则转案例向作品集服务。本站是决策沙盘，不是已成交证明。</p></div>
+  </div>
+</section>
+
+<section id="hundred">
+  <h2>第六件事 · 100× 能力分析（不改代码）</h2>
+  <p class="sub">基于本站真实静态结构与手册验证链路假设；暂时不修改已构建代码。</p>
+  <div class="card">
+    <ol>
+      <li><strong>证据：</strong>页面为静态 HTML+SVG+客户端配置器；瓶颈在「人工重跑样题」与「无服务端缓存节点」。</li>
+      <li><strong>极限假设：</strong>若节点 JSON 本地缓存 + 规则引擎覆盖 80% Lint，LLM 只处理命名与例外，同样人工时间可服务的章节回归次数可提升数量级。</li>
+      <li><strong>收益评估：</strong>从「每章每次全量人工」→「增量 diff 只审失败用例」；预期回归耗时降一个数量级（需用同一脱敏样题测 wall-clock，当前未测）。</li>
+      <li><strong>验证方法：</strong>固定样题；记录基线人工分钟数；引入缓存+规则后再测；对比检出率不得下降。未达则不作 100× 宣称。</li>
+      <li><strong>可质疑点：</strong>若买家要的是陪伴答疑，自动化对收入 100× 无效——应先用 7 天验证需求类型。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="risks">
+  <h2>第七件事 · 20 项风险规避（贴合方向 04 + HMI 主线）</h2>
+  <table>
+    <thead><tr><th>#</th><th>风险</th><th>检测信号</th><th>规避动作</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>信息过载</td><td>每日刷工具新闻&gt;改手册</td><td>情报任务取消；有具体工具变更再查</td></tr>
+      <tr><td>2</td><td>完美主义</td><td>2 章样稿迟迟不上架</td><td>硬截止：先够用版</td></tr>
+      <tr><td>3</td><td>城市过度优化</td><td>为城市讨论停产内容</td><td>内容推进与投递并行</td></tr>
+      <tr><td>4</td><td>薪酬锚定</td><td>副业定价脱离 69–189 带</td><td>对照邻近样本，标推断</td></tr>
+      <tr><td>5</td><td>沉没游戏经验</td><td>手册开头大谈转行故事</td><td>先写座舱/UI 状态问题</td></tr>
+      <tr><td>6</td><td>全有全无</td><td>非 OEM 案例就停</td><td>接受供应商/过渡项目案例</td></tr>
+      <tr><td>7</td><td>工具跳跃</td><td>同时学 5 个 AI 插件</td><td>本月只深挖一条 MCP 链路</td></tr>
+      <tr><td>8</td><td>确认偏误</td><td>只收藏成功案例</td><td>每周记一条过时差评风险</td></tr>
+      <tr><td>9</td><td>精力分散</td><td>又开新站点方向</td><td>主线 HMI 作品集优先；本方向限流</td></tr>
+      <tr><td>10</td><td>外部验证依赖</td><td>等点赞再写下一章</td><td>用样题 Eval 通过作进度</td></tr>
+      <tr><td>11</td><td>年龄焦虑</td><td>用「是否晚了」衡量</td><td>90 天：章节数+咨询数</td></tr>
+      <tr><td>12</td><td>低估量产组织</td><td>示例无约束条件</td><td>案例写硬件/协作约束</td></tr>
+      <tr><td>13</td><td>FOMO</td><td>新模型发布就改目录</td><td>非主线更优先则只记清单</td></tr>
+      <tr><td>14</td><td>短长期错位</td><td>只做可晒截图</td><td>每天保留不可见：Eval 条目</td></tr>
+      <tr><td>15</td><td>叙事固化</td><td>标题「游戏设计师的 AI 课」</td><td>改问题导向：状态切换与 Token 同步</td></tr>
+      <tr><td>16</td><td>准备伪装</td><td>无止损线继续扩写</td><td>2 章+草稿=可验证</td></tr>
+      <tr><td>17</td><td>比较错位</td><td>对标头部知识店铺销量</td><td>对标垂直设计工作流样本（若无则标未知）</td></tr>
+      <tr><td>18</td><td>AI 能力高估</td><td>宣传全自动无人工</td><td>标注 AI 辅助+人工决策点</td></tr>
+      <tr><td>19</td><td>目标漂移</td><td>手册变赚钱课</td><td>一句话：可验证提效步骤</td></tr>
+      <tr><td>20</td><td>负面自我对话</td><td>「还没准备好」循环</td><td>最小动作：导出一份 Token JSON</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="models">
+  <h2>第八件事 · 20 思维模型核对 + 补充</h2>
+  <div class="grid-3">
+    <div class="card"><h3>1 第一性原理</h3><p>手册原子=可复现章节+Eval，不是页数。</p></div>
+    <div class="card"><h3>2 系统思维</h3><p>Figma↔Git↔CI↔买家反馈回路；延迟=工具更新。</p></div>
+    <div class="card"><h3>3 概率思维</h3><p>垂直成交未知；用 7 天咨询分布估验。</p></div>
+    <div class="card"><h3>4 复利</h3><p>样题库与周更日志可滚雪球。</p></div>
+    <div class="card"><h3>5 逆向</h3><p>先列差评：过时、不可复现、夸大自动。</p></div>
+    <div class="card"><h3>6 二阶</h3><p>卖更新订阅→维护成本上升。</p></div>
+    <div class="card"><h3>7 机会成本</h3><p>写手册 vs 做 HMI 案例，主线优先。</p></div>
+    <div class="card"><h3>8 边际</h3><p>第 3 章起边际获客可能下降，先验证前 2 章。</p></div>
+    <div class="card"><h3>9 均值回归</h3><p>爆款截图不代表次月。</p></div>
+    <div class="card"><h3>10 帕累托</h3><p>Token+状态矩阵覆盖最高频痛点。</p></div>
+    <div class="card"><h3>11 奥卡姆</h3><p>能用 Lint 规则就不用大模型。</p></div>
+    <div class="card"><h3>12 证实偏差</h3><p>主动找「卖不动」信号。</p></div>
+    <div class="card"><h3>13 认知偏误</h3><p>锚定 189 课价；用中位 69 校准。</p></div>
+    <div class="card"><h3>14 峰终</h3><p>章节以前后对比结束。</p></div>
+    <div class="card"><h3>15 福格</h3><p>触发：卡住状态表时给可复制步骤。</p></div>
+    <div class="card"><h3>16 地图≠疆域</h3><p>MCP 图≠买家 Figma 权限现实。</p></div>
+    <div class="card"><h3>17 能力圈</h3><p>深挖设计流程；不装模型训练专家。</p></div>
+    <div class="card"><h3>18 博弈</h3><p>平台规则与合规边界。</p></div>
+    <div class="card"><h3>19 代理问题</h3><p>AI 优化「像答案」而非检出率。</p></div>
+    <div class="card"><h3>20 反脆弱</h3><p>工具变→更新机制变强。</p></div>
+  </div>
+  <p class="callout" style="margin-top:12px">补充模型：<strong>版本漂移守恒</strong>（设计真源与代码真源必有一方权威）；<strong>文档半衰期</strong>（无回归的手册默认按周衰减）。</p>
+</section>
+
+<section id="iters" class="iter">
+  <h2>第九件事 · 5 轮去 AI 味迭代</h2>
+  <p class="sub">详见 <a href="iterations/ROUND_LOG.md">iterations/ROUND_LOG.md</a>。视觉：深石墨 + 钴蓝网格 + 琥珀标注，刻意区别于方向 01/02/03。</p>
+  <ol>
+    <li><strong>R1</strong> 去掉紫蓝渐变与玻璃霓虹；建立蓝图网格底。</li>
+    <li><strong>R2</strong> 删「赋能/一站式/打造闭环」套话；证据口径前置。</li>
+    <li><strong>R3</strong> 加入可交互配置器，避免纯说明书。</li>
+    <li><strong>R4</strong> 18 张结构 SVG + 三分支总图。</li>
+    <li><strong>R5</strong> 三张现场质感图 + 等宽标注；Chrome headless 扫读检查。</li>
+  </ol>
+</section>
+
+<section id="verify">
+  <h2>第十件事 · 价值 / 有效性 / 必要性与数据验证</h2>
+  <p class="sub">本说明只放末页，不在前文章节零散打标。</p>
+  <div class="card">
+    <h3>为什么做本站</h3>
+    <p><strong>价值：</strong>把方向 04 从「感觉能卖」变成可扫描的决策沙盘（专家标准、分层用法、可核验仓库、风险与思维核对）。<strong>有效性：</strong>每条仓库含 commit/链接/状态；成交相关均标口径或未知。<strong>必要性：</strong>工具更新快，没有 Eval 与更新机制的资料默认腐坏——先有验证框架再投入 7 天制作。</p>
+    <h3>数据如何客观验证</h3>
+    <ul>
+      <li>仓库：打开 GitHub 链接核对 sha 与 README 是否仍描述所述机制。</li>
+      <li>样题：用 <code>samples/desensitized-brief.md</code> 复跑；记录检出率与耗时。</li>
+      <li>商业：7 天内咨询/收藏/退款理由；禁止用闲鱼全店销量或小红书榜单外推收入。</li>
+      <li>站点：本页与 <code>report.md</code>、核心 SVG 的 HTTP 200；配置器切换痛点有响应。</li>
+      <li>100×：仅当 wall-clock 与检出率双指标达标才可宣称，当前为方案未实测。</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  wulinjun007 / sidebiz-04-figma-ai-workflow · gh-pages · 检索与核验 2026-12-16 America/Los_Angeles · 长文见 report.md
+</footer>
+</div>
+<script src="app.js"><\/script>
+</body>
+</html>

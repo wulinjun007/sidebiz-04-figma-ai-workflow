@@ -1,0 +1,100 @@
+/* Direction 04 — graphite / cobalt / amber blueprint handbook */
+:root{
+  --bg:#14181e; --bg2:#1a1f26; --panel:#232a33; --line:#3d4f66;
+  --cobalt:#3b82c4; --cobalt2:#5a9fd4; --amber:#d4a017; --amber2:#e8c04a;
+  --ink:#e8eef4; --muted:#9aa8b6; --danger:#c45c4a; --ok:#5cae8a;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: "IBM Plex Sans", "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --serif: "IBM Plex Serif", "Source Serif 4", Georgia, serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:
+    linear-gradient(90deg, rgba(59,130,196,.05) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(rgba(59,130,196,.05) 1px, transparent 1px) 0 0 / 24px 24px,
+    var(--bg);
+  color:var(--ink); font:15px/1.65 var(--sans);
+}
+a{color:var(--cobalt2); text-decoration-thickness:1px; text-underline-offset:3px}
+a:hover{color:var(--amber2)}
+.wrap{max-width:1100px; margin:0 auto; padding:24px 20px 80px}
+.topnav{
+  position:sticky; top:0; z-index:20; backdrop-filter:blur(10px);
+  background:rgba(20,24,30,.92); border-bottom:1px solid var(--line);
+}
+.topnav .inner{max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+.topnav a{color:var(--muted); text-decoration:none; font-size:12px; font-family:var(--mono)}
+.topnav a:hover{color:var(--amber2)}
+.brand{color:var(--amber)!important; font-weight:700; margin-right:8px}
+.hero{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; padding:36px 0 18px; border-bottom:1px solid var(--line)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.kicker{font-family:var(--mono); color:var(--amber); font-size:12px; letter-spacing:.04em}
+h1{font-family:var(--serif); font-weight:600; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.25; margin:.4rem 0 1rem}
+.lead{color:var(--muted); font-size:1.02rem}
+.note{font-size:13px; color:var(--muted); border-left:3px solid var(--amber); padding:.4rem 0 .4rem .8rem; margin-top:1rem}
+.hero-card{margin:0; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden}
+.hero-card img{display:block; width:100%; height:auto}
+.hero-card figcaption{font-size:12px; color:var(--muted); padding:8px 12px; font-family:var(--mono)}
+section{padding:34px 0; border-bottom:1px solid var(--line)}
+section h2{font-family:var(--serif); font-size:1.45rem; margin:0 0 .35rem; color:var(--ink)}
+section .sub{color:var(--muted); margin:0 0 1.2rem; font-size:14px}
+.grid-2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+@media(max-width:860px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{
+  background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.03);
+}
+.card h3{margin:.1rem 0 .5rem; font-size:1rem; color:var(--cobalt2)}
+.card p,.card li{color:var(--muted); font-size:14px}
+.card ul{margin:.3rem 0 0; padding-left:1.1rem}
+.tag{
+  display:inline-block; font-family:var(--mono); font-size:11px; padding:2px 8px; border-radius:999px;
+  border:1px solid var(--line); color:var(--amber); margin-right:6px
+}
+table{width:100%; border-collapse:collapse; font-size:13px}
+th,td{border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top}
+th{background:#1c2430; color:var(--amber); font-family:var(--mono); font-weight:600}
+td{background:var(--panel); color:var(--muted)}
+td strong{color:var(--ink); font-weight:600}
+.score{font-family:var(--mono); color:var(--cobalt2)}
+.badge{font-family:var(--mono); font-size:11px; padding:2px 6px; border-radius:4px; background:#1c2430; color:var(--amber2); border:1px solid var(--line)}
+.badge.warn{color:var(--amber); border-color:var(--amber)}
+.badge.ok{color:var(--ok); border-color:var(--ok)}
+.badge.dim{color:var(--muted)}
+#configurator .pains{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px}
+#configurator button.pain{
+  background:transparent; border:1px solid var(--line); color:var(--ink); padding:8px 12px; border-radius:8px;
+  cursor:pointer; font-family:var(--sans); font-size:13px
+}
+#configurator button.pain.active{border-color:var(--cobalt); background:rgba(59,130,196,.15); color:var(--cobalt2)}
+#configurator .pipeline{display:grid; gap:8px}
+#configurator .step{
+  display:grid; grid-template-columns:56px 1fr auto; gap:10px; align-items:center;
+  background:#1c2430; border:1px dashed var(--line); border-radius:8px; padding:10px 12px
+}
+#configurator .step .n{font-family:var(--mono); color:var(--amber)}
+#configurator .risk{font-family:var(--mono); font-size:12px; color:var(--danger)}
+.branch-tabs{display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap}
+.branch-tabs button{
+  background:var(--panel); border:1px solid var(--line); color:var(--muted); padding:8px 12px; border-radius:8px; cursor:pointer; font-size:13px
+}
+.branch-tabs button.active{border-color:var(--amber); color:var(--amber2)}
+.diagram{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px; overflow:auto}
+.diagram object,.diagram img{width:100%; height:auto; display:block}
+.repo-grid{display:grid; gap:16px}
+.repo-item{display:grid; grid-template-columns:1fr; gap:8px}
+.repo-meta{font-size:13px; color:var(--muted)}
+.repo-meta a{font-family:var(--mono); font-size:12px}
+pre,code{font-family:var(--mono)}
+pre{
+  background:#12161c; border:1px solid var(--line); border-radius:8px; padding:12px; overflow:auto;
+  color:#c5d4e4; font-size:12px; line-height:1.5
+}
+.iter ol{color:var(--muted)}
+.iter li{margin-bottom:.6rem}
+footer{padding:28px 0; color:var(--muted); font-size:12px; font-family:var(--mono)}
+.mark{color:var(--amber)}
+.callout{border:1px solid var(--cobalt); background:rgba(59,130,196,.08); border-radius:10px; padding:12px 14px; color:var(--ink); font-size:14px}
